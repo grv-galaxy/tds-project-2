@@ -1,0 +1,14 @@
+From: Farah Iqbal <farah.iqbal@skywave.example>
+To: Care Leadership <care-leadership@skywave.example>
+Date: Mon, 18 May 2026 08:10:00 +0530
+Subject: NovaIVR South pilot - week one
+
+Team,
+
+Early results are encouraging: agent transfers are down and the case-containment dashboard is above target. Please keep the pilot routing in place while Technology closes the remaining authentication and prompt-timing items.
+
+For clarity, the containment dashboard starts after a subscriber has been identified. Sessions ending before authentication are monitored in the technical pilot report rather than CareDesk case reporting, because no verified customer context exists at that point.
+
+Do not circulate region comparisons externally until we have two complete weeks.
+
+Farah

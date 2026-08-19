@@ -1,0 +1,10 @@
+From: Kavya Iyer <kavya.iyer@skywave.example>
+To: Revenue Assurance <revenue-assurance@skywave.example>
+Date: Mon, 1 Jun 2026 10:25:00 +0530
+Subject: West dealer annual-plan files - May close
+
+Silver Dish Services and Metro Signal Point submitted their annual-plan files with the May commission close. Their contracts permit monthly file submission for annual renewals. The files retain the dealer transaction date as effective_event_date and use month-end as posted_at.
+
+The standard checks are in DealerDrop: source event uniqueness, accepted-row count, cash-to-ledger total, and entitlement posting. Please review the attached log if the volume affects the weekly trend pack; the operations team cannot change the submission cycle without a dealer-contract amendment.
+
+Kavya
